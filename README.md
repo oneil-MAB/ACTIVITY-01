@@ -3,7 +3,7 @@
 <head>
 
         <meta charset = "UTF-8">
-        <title>"Indoor Plants"</title>
+        <title>Indoor Plants</title>
 
     </head>
 
@@ -20,7 +20,7 @@
 
         <h2>Zanzibar Gem</h2>
         <P> The Zanzibar Gem, with its glossy green foliage, is a low-maintenance indoor
-            plat perfect for beginners.</P>
+            plant perfect for beginners.</P>
             <P>Price: $20</P>
             
             <img src = "https://edube.org/uploads/media/default/0001/04/zamioculcas-zanzibar-gem.jpg" 
